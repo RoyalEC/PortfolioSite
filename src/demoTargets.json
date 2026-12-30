@@ -1,0 +1,9 @@
+[
+  {"id":"routing","name":"WGUPS Routing Program","url":"https://routingapp-production.up.railway.app/"},
+  {"id":"class-roster","name":"Class Roster","url":"https://scripting-production.up.railway.app/"},
+  {"id":"ai-optimization","name":"AI Optimization Project","url":"https://web-production-e7c3f.up.railway.app/"},
+  {"id":"advanced-ai","name":"Advanced AI & ML Project","url":"https://advancedai-ml-production.up.railway.app/"},
+  {"id":"java-frameworks","name":"Java Frameworks Project","url":"https://javaframework-production.up.railway.app/mainscreen"},
+  {"id":"advanced-java","name":"Advanced Java Project","url":"https://javawebsite-production.up.railway.app/"},
+  {"id":"labyrinth","name":"Labyrinth Sprint","url":"https://completelabyrinthsprint-1.onrender.com"}
+]

@@ -1,0 +1,6 @@
+[variables]
+NIXPACKS_SPA_CADDY = "false"
+PORT = "8080"
+
+[start]
+cmd = "node server/index.mjs"

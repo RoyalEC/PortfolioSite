@@ -5,6 +5,7 @@ import Skills from './pages/Skills';
 import Contact from './pages/Contact';
 import Navbar from './components/Navbar';
 import Resume from './pages/Resume';
+import DemoLaunch from './pages/DemoLaunch';
 
 function App() {
   return (
@@ -17,6 +18,7 @@ function App() {
           <Route path="/skills" element={<Skills />} />
           <Route path="/contact" element={<Contact />} />
           <Route path="/resume" element={<Resume />} />
+          <Route path="/launch-demo/:id" element={<DemoLaunch />} />
         </Routes>
       </div>
     </Router>

@@ -1,3 +1,5 @@
+import LiveDemoLink from '../components/LiveDemoLink';
+
 function Projects() {
   return (
     <div className="bg-gray-100 dark:bg-gray-800 text-black dark:text-white shadow p-4">
@@ -30,9 +32,7 @@ function Projects() {
     <a href="https://github.com/RoyalEC/RoutingApp" target="_blank" rel="noreferrer">
       <button className="bg-blue-600 text-white px-4 py-2 rounded w-full sm:w-auto">View Source Code</button>
     </a>
-    <a href="https://routingapp-production.up.railway.app/" target="_blank" rel="noreferrer">
-      <button className="bg-green-600 text-white px-4 py-2 rounded w-full sm:w-auto">View Live App</button>
-    </a>
+    <LiveDemoLink url="https://routingapp-production.up.railway.app/" className="bg-green-600 text-white px-4 py-2 rounded w-full sm:w-auto hover:bg-green-700">View Live App</LiveDemoLink>
   </div>
 </div>
 
@@ -131,9 +131,7 @@ function Projects() {
     <a href="https://github.com/RoyalEC/CompleteLabyrinthSprint" target="_blank" rel="noreferrer">
       <button className="bg-blue-600 text-white px-4 py-2 rounded w-full sm:w-auto">View Source Code</button>
     </a>
-    <a href="https://completelabyrinthsprint-1.onrender.com" target="_blank" rel="noreferrer">
-      <button className="bg-green-600 text-white px-4 py-2 rounded w-full sm:w-auto">View Live App</button>
-    </a>
+    <LiveDemoLink url="https://completelabyrinthsprint-1.onrender.com" className="bg-green-600 text-white px-4 py-2 rounded w-full sm:w-auto hover:bg-green-700">View Live App</LiveDemoLink>
   </div>
 </div>
 
@@ -151,9 +149,7 @@ function Projects() {
     <span className="bg-indigo-500 px-2 py-1 rounded">Data Parsing</span>
   </div>
   <div className="mt-4">
-    <a href="https://scripting-production.up.railway.app/" target="_blank" rel="noreferrer">
-      <button className="bg-green-600 text-white px-4 py-2 rounded w-full sm:w-auto">View Live App</button>
-    </a>
+    <LiveDemoLink url="https://scripting-production.up.railway.app/" className="bg-green-600 text-white px-4 py-2 rounded w-full sm:w-auto hover:bg-green-700">View Live App</LiveDemoLink>
   </div>
 
 </div>
@@ -171,9 +167,7 @@ function Projects() {
     <span className="bg-pink-600 px-2 py-1 rounded">DQN</span>
   </div>
   <div className="mt-4">
-    <a href="https://web-production-e7c3f.up.railway.app/" target="_blank" rel="noreferrer">
-      <button className="bg-green-600 text-white px-4 py-2 rounded w-full sm:w-auto">View Live App</button>
-    </a>
+    <LiveDemoLink url="https://web-production-e7c3f.up.railway.app/" className="bg-green-600 text-white px-4 py-2 rounded w-full sm:w-auto hover:bg-green-700">View Live App</LiveDemoLink>
   </div>
 </div>
 <div className="bg-gray-100 p-4 rounded shadow">
@@ -189,9 +183,7 @@ function Projects() {
     <span className="bg-gray-700 px-2 py-1 rounded">USOIL</span>
   </div>
   <div className="mt-4">
-    <a href="https://advancedai-ml-production.up.railway.app/" target="_blank" rel="noreferrer">
-      <button className="bg-green-600 text-white px-4 py-2 rounded w-full sm:w-auto">View Live Endpoints</button>
-    </a>
+    <LiveDemoLink url="https://advancedai-ml-production.up.railway.app/" className="bg-green-600 text-white px-4 py-2 rounded w-full sm:w-auto hover:bg-green-700">View Live Endpoints</LiveDemoLink>
   </div>
 </div>
 {/* Project Cards will go here */}
@@ -208,9 +200,7 @@ function Projects() {
     <span className="bg-gray-700 px-2 py-1 rounded">CRUD</span>
   </div>
   <div className="mt-4">
-    <a href="https://javaframework-production.up.railway.app/mainscreen" target="_blank" rel="noreferrer">
-      <button className="bg-green-600 text-white px-4 py-2 rounded w-full sm:w-auto">View Live App</button>
-    </a>
+    <LiveDemoLink url="https://javaframework-production.up.railway.app/mainscreen" className="bg-green-600 text-white px-4 py-2 rounded w-full sm:w-auto hover:bg-green-700">View Live App</LiveDemoLink>
   </div>
 </div>
 {/* Project Cards will go here */}
@@ -227,9 +217,7 @@ function Projects() {
     <span className="bg-green-600 px-2 py-1 rounded">Design Patterns</span>
   </div>
   <div className="mt-4">
-    <a href="https://javawebsite-production.up.railway.app/" target="_blank" rel="noreferrer">
-      <button className="bg-green-600 text-white px-4 py-2 rounded w-full sm:w-auto">View Live Endpoints</button>
-    </a>
+    <LiveDemoLink url="https://javawebsite-production.up.railway.app/" className="bg-green-600 text-white px-4 py-2 rounded w-full sm:w-auto hover:bg-green-700">View Live Endpoints</LiveDemoLink>
   </div>
 </div>
 

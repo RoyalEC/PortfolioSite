@@ -1,4 +1,5 @@
 import Slider from 'react-slick';
+import LiveDemoLink from './LiveDemoLink';
 import "slick-carousel/slick/slick.css";
 import "slick-carousel/slick/slick-theme.css";
 
@@ -69,11 +70,9 @@ const ProjectCarousel = () => {
               </a>
             )}
             {proj.live && (
-              <a href={proj.live} target="_blank" rel="noreferrer">
-                <button className="bg-green-600 text-white px-4 py-2 rounded hover:bg-green-700 transition">
+              <LiveDemoLink url={proj.live} className="bg-green-600 text-white px-4 py-2 rounded hover:bg-green-700 transition">
                   Visit Website
-                </button>
-              </a>
+              </LiveDemoLink>
             )}
             {proj.playStore && (
               <a href={proj.playStore} target="_blank" rel="noreferrer">
